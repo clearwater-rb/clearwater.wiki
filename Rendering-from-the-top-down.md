@@ -33,4 +33,4 @@ Notice the `should_render?` method. We check the `todos` array against the one i
 
 ### Mutability Warning
 
-If you depend on mutable data at all in your components, you will want to `dup` it. For example, if you append a new todo to the list rather than creating a new array with the new todo added to the end, you should set `@todos = todos.dup` in `TodoList#initialize`. Similarly, you'll want to `dup` the individual tasks in the `TodoListItem` component so that when you compare it you won't be comparing the
+If you depend on mutable data at all in your components, you will want to `dup` it. For example, if you append a new todo to the list rather than creating a new array with the new todo added to the end, you should set `@todos = todos.dup` in `TodoList#initialize`. Similarly, you'll want to `dup` the individual tasks in the `TodoListItem` component so that when you compare it you won't be comparing the model with itself.
